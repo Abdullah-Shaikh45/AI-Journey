@@ -1,0 +1,17 @@
+[project]
+name = "ai-journey"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "accelerate>=1.15.0",
+    "diffusers>=0.40.0",
+    "huggingface-hub>=1.32.0",
+    "matplotlib>=3.11.2",
+    "safetensors>=0.8.0",
+    "sentence-transformers>=6.1.0",
+    "torch>=2.14.0",
+    "torchvision>=0.29.0",
+    "transformers>=5.17.0",
+]
